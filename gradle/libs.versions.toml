@@ -1,5 +1,5 @@
 [versions]
-application = "9.1.1"
+application = "9.5.3"
 kotlin = "2.2.21"
 
 ktx = "1.17.0"
