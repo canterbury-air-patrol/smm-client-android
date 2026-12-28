@@ -53,6 +53,14 @@ extensions.configure<ApplicationExtension> {
 }
 
 dependencies {
+    // Lint resolves its tools separately from the Gradle plugin classpath.
+    constraints {
+        add("androidLintTool", libs.build.guava)
+        add("androidLintTool", libs.build.commons.lang)
+        add("androidLintTool", libs.build.bcpkix)
+        add("androidLintTool", "org.apache.httpcomponents:httpclient:4.5.14")
+    }
+
     implementation(libs.androidx.ktx)
     implementation(libs.androidx.lifecycle.runtime)
     implementation(libs.androidx.lifecycle.viewmodel.compose)
